@@ -141,3 +141,29 @@ Harald Weinberg, Katrin Werner und der Fraktion DIE LINKE.
 - [opt] GESTA-Ordnungsnummer
 - [opt] Vorgangsablauf
 - [opt] Herausgeber
+
+## Abbildung
+
+### Vorschlag Magnus
+![magnus](https://github.com/demokratie-live/democracy-assets/blob/master/plan/eaxdYoKuIdeen_-_27.png)
+
+### Vorschlag Ulf
+
+- Listen
+  - Vorgänge
+    - Nummer
+    - Herausgeber/Initiative
+    - Typ
+    - Datum
+    - Titel
+    - Titel kurz
+    - Wahlperiode
+    - Aktueller Stand
+    - Initiatoren
+    - Text: Problem (und Ziel)
+    - Text: Lösung
+    - Text: Alternativen
+    - Text: Haushaltsausgaben ohne Erfüllungsaufwand / Kosten
+    - Wichtige Drucksachen
+    - Sachgebiete
+    - Inhalt
