@@ -1,0 +1,33 @@
+Eindrücke der App als Screenshots aus den verschiedenen Entwicklungsstufen.
+
+Neuste Screenshots sind ganz oben.
+
+## Iteration #1
+
+<img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2015.11.56.png" width="33%"/>
+<img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2012.48.06.png" width="33%"/>
+<img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2012.47.58.png" width="33%"/>
+
+---
+
+![1.9](https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2018.54.40.png)
+
+---
+
+![1.5](https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-07%20um%2013.14.02.png)
+
+---
+
+![1.4](https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-07%20um%2010.58.01.png)
+
+---
+
+![1.3](https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-06%20um%2017.06.56.png)
+
+---
+
+![1.2](https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-06%20um%2015.00.37.png)
+
+---
+
+![1](https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-04%20um%2019.53.23.png)
