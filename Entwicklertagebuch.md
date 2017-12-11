@@ -4,9 +4,9 @@ Neuste Screenshots sind ganz oben.
 
 ## Iteration #1
 
-<img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2015.11.56.png" width="33%"/>
-<img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2012.48.06.png" width="33%"/>
-<img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2012.47.58.png" width="33%"/>
+<img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2015.11.56.png" width="30%"/>
+<img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2012.48.06.png" width="30%"/>
+<img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2012.47.58.png" width="30%"/>
 
 ---
 
