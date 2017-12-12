@@ -34,4 +34,3 @@ Neuste Screenshots sind ganz oben.
 
 ---
 
-/Users/manuelruck/Screenshots/Bildschirmfoto 2017-12-12 um 10.22.42.png
