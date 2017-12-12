@@ -31,3 +31,7 @@ Neuste Screenshots sind ganz oben.
 ---
 
 ![1](https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-04%20um%2019.53.23.png)
+
+---
+
+/Users/manuelruck/Screenshots/Bildschirmfoto 2017-12-12 um 10.22.42.png
