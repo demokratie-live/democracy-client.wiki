@@ -2,7 +2,9 @@ Eindrücke der App als Screenshots aus den verschiedenen Entwicklungsstufen.
 
 Neuste Screenshots sind ganz oben.
 
-## Iteration #1
+## Sprint #1
+
+:movie_camera: <a href="https://www.youtube.com/watch?v=oTX59JhDmXU">Video des Entwicklungsstandes 15.12.2017</a>
 
 <img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2015.11.56.png" width="30%"/>
 <img src="https://github.com/demokratie-live/democracy-assets/blob/master/screenshots/Bildschirmfoto%202017-12-08%20um%2012.48.06.png" width="30%"/>
