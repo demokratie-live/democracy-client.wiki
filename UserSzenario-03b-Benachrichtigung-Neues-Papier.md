@@ -28,3 +28,11 @@ Peter möchte nun die neuen Informationen konsumieren. Seine Absichten sind diss
 ![03b](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/SZ03b_benachrichtigung_neues_papier.jpg)
 
 ### Offen
+
+- Welche Infos werden zu einem Änderungsantrag verlinkt
+- Taucht der Antrag auf der Hauptseite des Gesetzantrages auf
+- Verlinken wir direkt auf den Änderungsantrag - Hat der Nutzer das "Big Picture"?
+- Gibt es Abstimmungen zu Änderungsanträgen? [Nein]
+- Welche Papiere werden alle in das System eingepflegt?
+- Zu welchen kann der Nutzer Benachrichtigungen erhalten?
+- Wie fein kann der Nutzer die Benachrichtigungen einstellen?
