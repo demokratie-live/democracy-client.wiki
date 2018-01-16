@@ -30,7 +30,7 @@ Peter möchte nun die neuen Informationen konsumieren. Seine Absichten sind diss
 ### Offen
 
 - Welche Infos werden zu einem Änderungsantrag verlinkt
-- Taucht der Antrag auf der Hauptseite des Gesetzantrages auf
+- Taucht der Antrag auf der Hauptseite des Gesetzentwurf auf
 - Verlinken wir direkt auf den Änderungsantrag - Hat der Nutzer das "Big Picture"?
 - Gibt es Abstimmungen zu Änderungsanträgen? [Nein]
 - Welche Papiere werden alle in das System eingepflegt?
