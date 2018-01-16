@@ -36,3 +36,4 @@ Peter möchte ein bestimmtes, ihm über ein Stichwort bekanntes, Gesetz Informat
 - Suchicon länger gedrückt halten für Advanced Search Screen?
 - Werden auch Änderungsanträge etc angezeigt?
 - Wer filtert? [Server vs Client]
+- Bei tippen auf zurück [Bild3] - zurück zur gefilterten Liste oder Gesamtliste? [gefilterte Liste]
