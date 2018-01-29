@@ -25,7 +25,7 @@ Peter möchte nun die neuen Informationen konsumieren. Seine Absichten sind diss
 - [zeigt] Informationen zu dem Gesetzentwurf, an die Stelle gescrollt, an der der beworbene Änderungsantrag eingebunden/verlinkt ist.
 - Peter ist nun in der Lage die Meta-Informationen zu dem Änderungsantrag zu sehen, sowie die Informationen zu dem Antrag mit einem Klick zu erreichen
 
-![03b](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/SZ03b_benachrichtigung_neues_papier.jpg)
+![03b](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US03/SZ03b_benachrichtigung_neues_papier.jpg)
 
 ### Offen
 
