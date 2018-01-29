@@ -23,7 +23,7 @@ Petra möchte ihren Account löschen und alle dazugehörigen Informationen. Sie 
 - Ein Popup öffnet sich, welches sie darauf hinweist, dass ihr Account mit der Bestätigung gelöscht wird.
 - Hastig tippt sie auf Ja/Bestätigen
 
-![12](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/SZ12_account_löschen.jpg)
+![12](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US12/SZ12_account_löschen.jpg)
 
 ### Offen
 
