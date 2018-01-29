@@ -25,7 +25,7 @@ Peter, wachgerüttelt von der Handy-Benachrichtigung, möchte nun abstimmen.
 - [zeigt] die beworbene Abstimmung
 - Peter ist nun in der Lage Hintergrundinfos zu dem Gesetz zu erlangen und abzustimmen.
 
-![03a](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/SZ03a_benachrichtigung_neue_abstimmung.jpg)
+![03a](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US03/SZ03a_benachrichtigung_neue_abstimmung.jpg)
 
 ### Offen
 
