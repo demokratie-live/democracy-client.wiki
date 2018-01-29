@@ -38,8 +38,8 @@ M. landet auf der Can-Do-Liste der aktuellen Abstimmungen
 
 Im nachfolgenden Screen wird M. gebeten ihre persönlichen Datenschutzeinstellung(en) zu wählen
 
-![S01](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US02a/02a_1.jpg)
-![S02](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US02a/02a_2.jpg)
+![S01](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US02/02a_1.jpg)
+![S02](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US02/02a_2.jpg)
 
 ### Offen
 - Handy: Public-Private-Key-Encryption mit Anonymisierung der Stimme, ermöglicht lokalen Wahl-O-Mat
