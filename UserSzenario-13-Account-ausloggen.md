@@ -25,7 +25,7 @@ Petra möchte ihren Account ausloggen.
 - Petra befindet sich nun wieder auf dem Listenscreen. Oben im Menü wird statt ihres Nutzerprofilbildes ein Icon für Nicht-Eingeloggt angezeigt.
 - Petra ist erleichtert und schließt die App mit [zurück]
 
-![13](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/SZ13_account_ausloggen.jpg)
+![13](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US13/SZ13_account_ausloggen.jpg)
 
 ### Offen
 - Werden die Stimmen des Accounts weiterhin angezeigt?
