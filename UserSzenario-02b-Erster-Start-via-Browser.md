@@ -30,7 +30,7 @@ L. möchte mehr darüber erfahren was diese Abstimmungsapp DEMOCRACY ist und wie
 
 **exkludiert/übersprungen**, weil: barrierefreies Benutzen
 
-### sofern Registratur
+#### sofern Registratur
 - M. gelangt zum Registatur-Screen – hier wird ihre Handynummer abgefragt – Unten steht “Warum mit der Handynummer registrieren?”
 - Nach der Eingabe ihrer Handynummer fordert M. einen Aktivierungscode mittels Klick auf “Code anfordern” an
 - SMS-Push übermittelt M. den für ihre Handynummer gültigen Registraturcode
