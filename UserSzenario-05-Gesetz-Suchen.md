@@ -28,7 +28,7 @@ Peter möchte ein bestimmtes, ihm über ein Stichwort bekanntes, Gesetz Informat
 - Das gesuchte Gesetz erscheint im SingleScreen auf Peter's Handy
 - Peter informiert sich und stimmt (nachträglich) ab.
 
-![05](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/SZ05_gesetz_suchen.jpg)
+![05](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US05/SZ05_gesetz_suchen.jpg)
 
 ### Offen
 
