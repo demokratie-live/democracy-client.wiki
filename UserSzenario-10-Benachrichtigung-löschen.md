@@ -38,4 +38,4 @@ Eine Woche keine Push-Benachrichtigungen erhalten.
 
 - Spezielle Benachrichtigung löschen
 
-![S06](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US10/DemD%20SZ10%20Benachricht%20-%206.png)
+![S06](https://github.com/demokratie-live/democracy-assets/blob/master/userstories/US10/DemD%20SZ10%20Benachricht%20-%205.png)
