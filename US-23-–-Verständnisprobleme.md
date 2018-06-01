@@ -13,4 +13,5 @@ E. möchte sich darüber informieren, welche Bedeutung diese Elemente haben, um 
 
 ### Offen
 a) FAQ
+
 b) In-App-Tutorial
