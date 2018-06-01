@@ -17,3 +17,17 @@
 [US 05 Gesetz Suchen](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-05-Gesetz-Suchen)
 
 [US 06 Nur bestimmte Gesetze sehen](https://github.com/demokratie-live/democracy-client/wiki/US-06-Nur-bestimmte-Gesetze-sehen)
+
+[US 07 Abstimmung teilen](https://github.com/demokratie-live/democracy-client/wiki/US-07-Abstimmung-teilen)
+
+[US 08 Externer Link](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-08-Externer-Link)
+
+[US 09 App mit schlechter Internetverbindung verwenden](https://github.com/demokratie-live/democracy-client/wiki/US-09-App-mit-schlechter-Internetverbindung-verwenden)
+
+[US 10 Benachrichtigung löschen](https://github.com/demokratie-live/democracy-client/wiki/US-10-Benachrichtigung-löschen)
+
+[US 11 Bei Google nach Gesetz suchen](https://github.com/demokratie-live/democracy-client/wiki/US-11-Bei-Google-nach-Gesetz-suchen)
+
+[US 12  Account löschen](https://github.com/demokratie-live/democracy-client/wiki/US-12--Account-löschen)
+
+[US 13 Account ausloggen](https://github.com/demokratie-live/democracy-client/wiki/US-13-Account-ausloggen)
