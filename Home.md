@@ -53,3 +53,5 @@ US 21 Nutzer über neue Funktionen informieren
 [US 23 – Verständnisprobleme](https://github.com/demokratie-live/democracy-client/wiki/US-23-–-Verständnisprobleme)
 
 [US 24 – Fraktionsergebnisse sichten](https://github.com/demokratie-live/democracy-client/wiki/US-24-–-Fraktionsergebnisse-sichten)
+
+[US 25 – Sicherheitseinstellungen wählen](https://github.com/demokratie-live/democracy-client/wiki/US-25-–-Sicherheitseinstellungen-wählen)
