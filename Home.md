@@ -10,7 +10,7 @@
 
 [US 03a Benachrichtigung Neue Abstimmung](https://github.com/demokratie-live/democracy-client/wiki/US-03a-Benachrichtigung-Neue-Abstimmung)
 
-[US 3b Benachrichtigung Neues Papier](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-03b-Benachrichtigung-Neues-Papier)
+[US 03b Benachrichtigung Neues Papier](https://github.com/demokratie-live/democracy-client/wiki/US-03b-Benachrichtigung-Neues-Papier)
 
 [US 04 Papier finden (Handy Browser)](https://github.com/demokratie-live/democracy-client/wiki/US-04-Papier-finden-(Handy-Browser))
 
