@@ -47,3 +47,5 @@ US 19 Zum BT Vorhaben argumentieren
 [US 20 Weiterführende Infos einbringen](https://github.com/demokratie-live/democracy-client/wiki/Us-20-Nutzer-möchte-weiterführende-Infos-einbringen)
 
 US 21 Nutzer über neue Funktionen informieren
+
+[US 22 – Beratungszustand verstehen](https://github.com/demokratie-live/democracy-client/wiki/US-22-–-Beratungszustand-verstehen)
