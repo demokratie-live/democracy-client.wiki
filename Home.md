@@ -49,3 +49,5 @@ US 19 Zum BT Vorhaben argumentieren
 US 21 Nutzer über neue Funktionen informieren
 
 [US 22 – Beratungszustand verstehen](https://github.com/demokratie-live/democracy-client/wiki/US-22-–-Beratungszustand-verstehen)
+
+[US 23 – Verständnisprobleme](https://github.com/demokratie-live/democracy-client/wiki/US-23-–-Verständnisprobleme)
