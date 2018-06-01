@@ -7,3 +7,7 @@
 [US 02b Erster Start via Browser](https://github.com/demokratie-live/democracy-client/wiki/US-02b-Erster-Start-via-Browser)
 
 [US 02c Erster Start via Handy Browser](https://github.com/demokratie-live/democracy-client/wiki/US-02c-Erster-Start-via-Handy-Browser)
+
+[US 3 Benachrichtigung über Neues Papier](https://github.com/demokratie-live/democracy-client/wiki/US03-Benachrichtigung-über-Neues-Papier)
+
+[US 03a Benachrichtigung Neue Abstimmung](https://github.com/demokratie-live/democracy-client/wiki/US-03a-Benachrichtigung-Neue-Abstimmung)
