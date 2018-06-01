@@ -31,3 +31,19 @@
 [US 12  Account löschen](https://github.com/demokratie-live/democracy-client/wiki/US-12--Account-löschen)
 
 [US 13 Account ausloggen](https://github.com/demokratie-live/democracy-client/wiki/US-13-Account-ausloggen)
+
+[US 14 Videos eines Poltikers filtern]()
+
+[US 15 Medien Filtern nach Politikern und/oder Parteien]()
+
+[US 16 Einfache Sprache benutzen]()
+
+[US 17 Abstimmen](https://github.com/demokratie-live/democracy-client/wiki/US-17-Abstimmen)
+
+[US 18 Upvoten / Upvote zurück nehmen]()
+
+[US 19 Zum BT Vorhaben argumentieren]()
+
+[US 20 Weiterführende Infos einbringen](https://github.com/demokratie-live/democracy-client/wiki/Us-20-Nutzer-möchte-weiterführende-Infos-einbringen)
+
+
