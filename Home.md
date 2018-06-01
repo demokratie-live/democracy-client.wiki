@@ -1,4 +1,4 @@
 US
 
-[US01](US 01 Closed Beta App Installation)
-[US02a](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-02a-Erster-Start-der-App---Mobilger%C3%A4t)
+[US 01 Closed Beta App Installation](https://github.com/demokratie-live/democracy-client/wiki/US-01-Closed-Beta-App-Installation)
+[US 02a Erster Start der App Mobilgerät](https://github.com/demokratie-live/democracy-client/wiki/US-02a-Erster-Start-der-App---Mobilgerät)
