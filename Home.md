@@ -23,7 +23,7 @@
 
 [US 07 Abstimmung teilen](https://github.com/demokratie-live/democracy-client/wiki/US-07-Abstimmung-teilen)
 
-[US 08 Externer Link](https://github.com/demokratie-live/democracy-client/wiki/UserSzenario-08-Externer-Link)
+[US 08 Externer Link](https://github.com/demokratie-live/democracy-client/wiki/US-08-Externer-Link)
 
 [US 09 App mit schlechter Internetverbindung verwenden](https://github.com/demokratie-live/democracy-client/wiki/US-09-App-mit-schlechter-Internetverbindung-verwenden)
 
