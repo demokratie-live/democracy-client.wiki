@@ -29,7 +29,7 @@
 
 🔴 [US 09 App mit schlechter Internetverbindung verwenden](https://github.com/demokratie-live/democracy-client/wiki/US-09-App-mit-schlechter-Internetverbindung-verwenden)
 
-🔴 [US 10 Benachrichtigung löschen](https://github.com/demokratie-live/democracy-client/wiki/US-10-Benachrichtigung-löschen)
+🔵 [US 10 Benachrichtigung löschen](https://github.com/demokratie-live/democracy-client/wiki/US-10-Benachrichtigung-löschen)
 
 🔴 [US 11 Bei Google nach Gesetz suchen](https://github.com/demokratie-live/democracy-client/wiki/US-11-Bei-Google-nach-Gesetz-suchen)
 
