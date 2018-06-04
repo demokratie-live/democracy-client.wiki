@@ -18,7 +18,7 @@ M. gelangt in das Info-Tutorial ☑️
   - Willkommen bei DEMOCRACY – in der Zukunft
   - Beobachte
   - Informiere Dich
-  ~~-Diskutiere~~
+  - ~~Diskutiere~~
   - Stimme ab
   - Vergleiche
 
