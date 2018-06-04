@@ -14,20 +14,18 @@ L. möchte mehr darüber erfahren was diese Abstimmungsapp DEMOCRACY ist und wie
 - democracy-deutschland.de – der Browser lädt eine neue Seite
 - Die Website zeigt L. einen Handyscreen der App – daneben steht “Available on App Store” und “Get it on Google PlayStore”
 - L. überscrollt und landet bei der Frage “Worum geht es bei DEMOCRACY?” 
-- Darunter zeigen 6 Auswahlfelder L. die möglichen Aktionen (On-Boarding-Prozess)
-  - Liste der aktuellen Abstimmungen des BT (Can Do) 
-  - Liste aller ankündigten, zukünftigen Abstimmungen (Drucksachen)
-  - Informieren/ Pro-Contra-Diskutieren
-  - eigene Abstimmung vornehmen
-  - Vergleichen 
-  - Datenschutzmodelle
+- (Info-Tutorial)
+  - Beobachte
+  - Informiere Dich
+  - Diskutiere
+  - Stimme Ab
+  - Vergleiche 
 - L. klickt auf 2., 3., 4., 5., 6., – der Handybildschirm daneben ändert jeweils seine Ansicht
 - L. überscrollt auch diese Teile der Website 
 - L. klickt darunter auf “Zur Browserverin” – der Browser öffnet app.democracy-deutschland.de
-- L. sieht das Logo von DEMOCRACY (Splashscreen) 3sec
-- Im nachfolgenden Screen wird L. der Login/ die Registratur angeboten – Sie klickt “Überspringen”
 - L. landet auf dem DEMOCRACY Browser Cockpit
 
+-----------------------MVP-irrelevant--------------------------------
 **exkludiert/übersprungen**, weil: barrierefreies Benutzen
 
 #### sofern Registratur
