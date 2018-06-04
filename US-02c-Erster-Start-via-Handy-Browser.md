@@ -12,18 +12,18 @@ L. möchte mehr darüber erfahren was diese Abstimmungsapp DEMOCRACY ist und wie
 ### Ablauf
 Nach Überfliegen des Artikel klickt L. auf den weiterführenden Link
 democracy-deutschland.de – der Browser lädt eine neue Seite
+
 Die Website zeigt L. einen Handyscreen der App – daneben steht “Available on App Store” und “Get it on Google PlayStore”
-L. überscrollt und landet bei der Frage “Worum geht es bei DEMOCRACY?”
-(Info-Tutorial)
-Beobachte
-Informiere Dich
-Diskutiere
-Stimme Ab
-Vergleiche
+
+L. überscrollt und landet bei der Frage “Worum geht es bei DEMOCRACY?” (Info-Tutorial)
+Beobachte;Informiere Dich;Diskutiere;Stimme Ab;Vergleiche
+
 L. klickt auf 2., 3., 4., 5., 6., – der Handybildschirm daneben ändert jeweils seine Ansicht
 L. überscrollt auch diese Teile der Website
 L. klickt darunter auf “Zur Browserverin” – der Browser öffnet app.democracy-deutschland.de
 L. landet auf dem DEMOCRACY Browser Cockpit
+
+App-Download/Öffnen wird angeboten
 
 **exkludiert/übersprungen**, weil: barrierefreies Benutzen
 
