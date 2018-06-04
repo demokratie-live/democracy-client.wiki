@@ -26,6 +26,7 @@ L. möchte mehr darüber erfahren was diese Abstimmungsapp DEMOCRACY ist und wie
 - L. landet auf dem DEMOCRACY Browser Cockpit
 
 -----------------------MVP-irrelevant--------------------------------
+
 **exkludiert/übersprungen**, weil: barrierefreies Benutzen
 
 #### sofern Registratur
