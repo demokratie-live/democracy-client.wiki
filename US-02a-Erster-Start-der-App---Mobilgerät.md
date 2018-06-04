@@ -10,21 +10,20 @@ Mathilde, 27, POWI-Masterstudentin, grundsatzdebatten-affin, skeptisch, Mobilger
 M. möchte sich einen ersten Überblick über den Funktions- und Informationsumfang der App DEMOCRACY verschaffen – ausgeschrieben wurde sie als Wunderwaffe hinsichtlich Transparenz, politischer Bildung und digitaler Partizipation.
 
 ### Ablauf
-M. öffnet die App
-M. sieht das Logo von DEMOCRACY (Splashscreen)
-Durch Wischen nach rechts (Dissolve) gelangt M. in das On-Boarding-Tutorial 
-- 6-Screen-Einleitung, was M. mit der App machen kann (x)
-  - Liste der aktuellen Abstimmungen des BT (Can Do) 
-  - Liste aller ankündigten, zukünftigen Abstimmungen (Drucksachen)
-  - Informieren/ Pro-Contra-Diskutieren
-  - eigene Abstimmung vornehmen
-  - Vergleichen
-  - Datenschutzmodelle
-- interaktiver On-Boarding-Prozess (o)
+M. öffnet die App 
+M. sieht das Logo von DEMOCRACY (Splashscreen) ☑️
+M. gelangt in das Info-Tutorial ☑️
+- 5-Screen-Einleitung, was M. mit der App machen kann (x)
+  - Willkommen bei DEMOCRACY – in der Zukunft
+  - Beobachte
+  - Informiere Dich
+  ~~-Diskutiere~~
+  - Stimme ab
+  - Vergleiche
 
-M. sieht sich 4/6 Funktionalitäten an und klickt dann “Get Started”
+M. sieht sich 5/5 Funktionalitäten an und klickt dann “Los gehts!”
 Im nachfolgenden Screen wird M. die Registratur angeboten – Sie klickt “Überspringen”
-M. landet auf der Can-Do-Liste der aktuellen Abstimmungen
+M. landet auf dem List-View der aktuellen Abstimmungen
 
 **exkludiert/übersprungen, weil:** barrierefreies Benutzen
 
