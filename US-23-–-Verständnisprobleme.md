@@ -1,7 +1,7 @@
 ## User Szenario 23: Verständnis
 
 ### Kontext
-E. hat sich die App angesehen und versteht nicht, was die grünen, roten und grauen Zeitangaben unter dem Dach (?) und der Zahl (?) beuteten sollen.
+E. hat sich die App angesehen und versteht nicht, was die grünen, roten und grauen Zeitangaben unter dem Dach (?) und der Zahl (?) bedeuten sollen.
 
 ### Nutzer
 Erich, 45, Filialleiter DM
