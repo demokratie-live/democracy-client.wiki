@@ -1,7 +1,7 @@
 ## User Szenario 02a: Erster Start der App - Mobilgerät
 
 ### Kontext
-M. interessiert sich für politisches Framing und Medienkompetenz. Für ihre Masterarbeit schaut sie sich dafür insbesondere die sogenannten Alternativen-Medien an. Ein Hinweis von KenFM inspiriert sie, sich privat die DEMOCRACY App heruntergeladen.
+M. interessiert sich für politisches Framing und Medienkompetenz. Für ihre Masterarbeit schaut sie sich dafür insbesondere die sogenannten Alternativen-Medien an. Ein Hinweis von KenFM inspiriert sie, sich privat die DEMOCRACY App herunterzuladen.
 
 ### Nutzer
 Mathilde, 27, POWI-Masterstudentin, grundsatzdebatten-affin, skeptisch, Mobilgerät-Nutzer – App
