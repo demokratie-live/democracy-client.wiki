@@ -19,11 +19,16 @@ L. überscrollt und landet bei der Frage “Worum geht es bei DEMOCRACY?” (Inf
 Beobachte;Informiere Dich;Diskutiere;Stimme Ab;Vergleiche
 
 L. klickt auf 2., 3., 4., 5., 6., – der Handybildschirm daneben ändert jeweils seine Ansicht
+
 L. überscrollt auch diese Teile der Website
+
 L. klickt darunter auf “Zur Browserverin” – der Browser öffnet app.democracy-deutschland.de
+
 L. landet auf dem DEMOCRACY Browser Cockpit
 
 App-Download/Öffnen wird angeboten
+
+----------------------MVP-irrelevant-------------------------
 
 **exkludiert/übersprungen**, weil: barrierefreies Benutzen
 
