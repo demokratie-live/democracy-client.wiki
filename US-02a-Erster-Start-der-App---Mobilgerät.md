@@ -12,6 +12,7 @@ M. möchte sich einen ersten Überblick über den Funktions- und Informationsumf
 ### Ablauf
 M. öffnet die App 
 M. sieht das Logo von DEMOCRACY (Splashscreen) ☑️
+
 M. gelangt in das Info-Tutorial ☑️
 - 5-Screen-Einleitung, was M. mit der App machen kann (x)
   - Willkommen bei DEMOCRACY – in der Zukunft
