@@ -1,3 +1,6 @@
+"Teile Dein Wissen mit anderen. Dies ist eine gute Möglichkeit, Unsterblichkeit zu erlangen."
+(Dalai Lama)
+
 ## User Stories
 ⚫ MVP-irrelevant
 🔴 MVP-ToDo
