@@ -1,11 +1,1 @@
-## User Szenario ##: NAME
-
-### Kontext
-
-### Nutzer
-
-### Ziel
-
-### Ablauf
-
-### Offen
+Moved to: https://github.com/demokratie-live/democracy-docu/wiki/Userstory-Template
